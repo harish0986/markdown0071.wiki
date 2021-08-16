@@ -3,11 +3,11 @@
 
 [Create a table](#Create-a-table)
 
-[Upload image](Upload-image)
+[Upload an image](Upload-an-image)
 
-[Create a new link](Create-a-new-link)
+[Creating a new link](Creating-a-new-link)
 
-[Create a link to email address](Create-a-link-to-email-address)
+[Creating a link to an email address](Create-a-link-to-an-email-address)
 
 
 
