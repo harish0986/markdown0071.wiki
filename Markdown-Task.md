@@ -1,3 +1,17 @@
+# Table of Contents
+[Markdown Syntax Practice](#Markdown-Syntax-Practice)
+
+[Create a table](#Create-a-table)
+
+[Upload an image](Upload-an-image)
+
+[Create a new link](Create-a-new-link)
+
+[Create a link to email address](Create-a-link-to-email-address)
+
+
+
+
 # Markdown Syntax Practice
 
 We are going to learn the following
