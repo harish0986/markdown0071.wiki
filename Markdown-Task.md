@@ -3,7 +3,7 @@
 
 [Create a table](#Create-a-table)
 
-[Upload an image](Upload-an-image)
+[Upload image](Upload-image)
 
 [Create a new link](Create-a-new-link)
 
