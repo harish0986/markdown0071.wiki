@@ -17,4 +17,13 @@ We are going to learn the following
 4 | Hariharan | 71 | C | Passed |
 
 ## Upload an image
+![](https://github.com/harish0986/markdown0071/blob/main/technical%20writing.jpg)
+ 
+## Creating a new link 
+
+To know more about the course, please visit the [Content Writing Course](https://ect.co.in/content-writing-courses/) page
+
+### Creating a link to an email address
+
+[Myemailaddress](mailtocorp.hari@gmail.com)
 
