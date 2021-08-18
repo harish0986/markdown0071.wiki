@@ -1,3 +1,5 @@
+# Table of Contents
+
 [How to create and publish a free blog on WordPress](#How-to-create-and-publish-a-free-blog-on-WordPress)
 
 [Description](#Description)
@@ -22,7 +24,7 @@ This technical documentation will guide you on how to make a free blog on WordPr
 
 ## Description
 
-WordPress is the easiest and the most popular software to build a website or create a free blog. 
+WordPress is one the easiest and popular software to build a website or create a free blog. 
 
 # Step 1 - Create an account
 
@@ -132,12 +134,13 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 ![](https://github.com/harish0986/markdown0071/blob/main/Post2.png)
 
-* Once your content is ready, click on the Publish tab and get the pre-publish prompts.
-* Click on the Publish tab once again to make your post public.
+* Once your content is ready, click on the **Publish** tab and get the **pre-publish** prompts.
+* Click on the **Publish** tab once again to make your post public.
+
+![](https://github.com/harish0986/markdown0071/blob/main/PublishPost.png)
 
 
-
-
+**Note:** You can edit, publish or delete posts as per your need.
 
 
 
