@@ -104,6 +104,14 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 * Click on the **Save Changes** tab
 
+![](https://github.com/harish0986/markdown0071/blob/main/Save%20Changes.png)
+
+# Step 6 - Edit the pages
+
+* Go back to the **dashboard**.
+* Click on the **three dots icon** located on the right side of the page.
+* Click on **Edit**
+
 
 
 
