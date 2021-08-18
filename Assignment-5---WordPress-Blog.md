@@ -16,3 +16,19 @@
 
 [Step 7 - Upload a post](#Upload-a-post)
 
+# How to create and publish a free blog on WordPress
+
+This technical documentation will guide you on how to make a free blog on WordPress.
+
+## Description
+
+WordPress is the easiest and the most popular software to build a website or create a free blog. 
+
+# Step 1 - Create an account
+
+* Visit [WordPress website](https://wordpress.com/)
+* Click on the tab **Start Your Website**
+
+
+
+
