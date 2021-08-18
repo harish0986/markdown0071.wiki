@@ -43,7 +43,7 @@ WordPress is the easiest and the most popular software to build a website or cre
 * This screen allows you to enter the site's name of your choice or some descriptive keywords to proceed further.
 * Choose the free domain name from the suggested ones.
 
-![](https://github.com/harish0986/markdown0071/blob/main/DomainName.png)
+![](https://github.com/harish0986/markdown0071/blob/main/DomainName1.png)
 
 * Click on the **Start with a free site** tab 
 
