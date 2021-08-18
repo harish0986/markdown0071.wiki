@@ -88,7 +88,13 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 ![](https://github.com/harish0986/markdown0071/blob/main/Appearance%20Menu1.png)
 
-* On the next screen, click **Create New Menu**
+* On the next screen, click the**Create New Menu** tab
+
+![](https://github.com/harish0986/markdown0071/blob/main/NewMenu.png)
+
+* Name your menu
+* Select the menu location
+* Click on the **Next** tab
 
 
 
