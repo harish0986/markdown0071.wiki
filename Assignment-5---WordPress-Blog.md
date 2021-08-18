@@ -36,6 +36,12 @@ WordPress is the easiest and the most popular software to build a website or cre
 * Create a password
 * Click on the **Create Your Account** tab
 
+![](https://github.com/harish0986/markdown0071/blob/main/new-wordpress-account.png)
+
+# Step 2 - Get a domain
+
+* This screen allows you to enter the site's name of your choice or some descriptive keywords to proceed further.
+* Choose the free domain name from the suggested ones.
 
 
 
