@@ -66,6 +66,13 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 * Click on the **Return to My Home** tab
 
+![](https://github.com/harish0986/markdown0071/blob/main/Home.png)
+
+# Step 4 - Create a page
+
+* On the sidebar of the dashboard, click on **Pages** > Add New
+
+
 
 
 
