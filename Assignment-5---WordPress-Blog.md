@@ -80,6 +80,14 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 * Once you are through with your content, click on the **Publish** tab
 
+![](https://github.com/harish0986/markdown0071/blob/main/Publish.png)
+
+# Step 5 - Create a menu
+
+* On the sidebar of the dashboard, click on Appearance > Menus   
+
+
+
 
 
 
