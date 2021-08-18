@@ -140,7 +140,7 @@ WordPress is one the easiest and popular software to build a website or create a
 ![](https://github.com/harish0986/markdown0071/blob/main/PublishPost.png)
 
 
-**Note:** You can edit, publish or delete posts as per your need.
+**Note:** You can publish, edit or delete posts as per your need.
 
 
 
