@@ -27,7 +27,14 @@ WordPress is the easiest and the most popular software to build a website or cre
 # Step 1 - Create an account
 
 * Visit [WordPress website](https://wordpress.com/)
-* Click on the tab **Start Your Website**
+* Click on the **Start Your Website** tab
+
+![](https://github.com/harish0986/markdown0071/blob/main/Wordpress%20first%20page.jpg)
+
+* Type in your email address
+* Select a user name
+* Create a password
+* Click on the **Create Your Account** tab
 
 
 
