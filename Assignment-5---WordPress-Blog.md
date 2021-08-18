@@ -70,7 +70,7 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 # Step 4 - Create a page
 
-* On the sidebar of the dashboard, click on **Pages** > Add New
+* On the sidebar of the dashboard, click **Pages** > Add New
 
 ![](https://github.com/harish0986/markdown0071/blob/main/NewPage1.png)
 
@@ -84,7 +84,11 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 # Step 5 - Create a menu
 
-* On the sidebar of the dashboard, click on Appearance > Menus   
+* On the sidebar of the dashboard, click Appearance > Menus   
+
+![](https://github.com/harish0986/markdown0071/blob/main/Appearance%20Menu1.png)
+
+* On the next screen, click **Create New Menu**
 
 
 
