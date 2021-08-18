@@ -100,6 +100,12 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 * Click on the **Add Items** tab, include all the pages that have been created.
 
+![](https://github.com/harish0986/markdown0071/blob/main/AddItems.png)
+
+* Click on the **Save Changes** tab
+
+
+
 
 
 
