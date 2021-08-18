@@ -62,7 +62,9 @@ WordPress is the easiest and the most popular software to build a website or cre
 * Enter a title of your choice
 * Click on **Save settings** tab
 
+![](https://github.com/harish0986/markdown0071/blob/main/SiteName.png)
 
+* Click on the **Return to My Home** tab
 
 
 
