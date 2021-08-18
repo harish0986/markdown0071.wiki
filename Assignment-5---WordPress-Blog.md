@@ -127,8 +127,13 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 ![](https://github.com/harish0986/markdown0071/blob/main/Posts.png)
 
-* Enter a title and start typing to get more options.
-* By clicking on the plus sign, you will get more options on the sidebar.
+* Enter a **title** and start typing to get more options.
+* By clicking on the **plus sign**, you will get more options on the sidebar.
+
+![](https://github.com/harish0986/markdown0071/blob/main/Post2.png)
+
+* Once your content is ready, click on the Publish tab and get the pre-publish prompts.
+* Click on the Publish tab once again to make your post public.
 
 
 
