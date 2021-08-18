@@ -76,6 +76,10 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 * Choose a layout of your choice or else, begin with a blank page.
 
+![](https://github.com/harish0986/markdown0071/blob/main/Layout.png)
+
+* Once you are through with your content, click on the **Publish** tab
+
 
 
 
