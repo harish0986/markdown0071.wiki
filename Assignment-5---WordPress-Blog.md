@@ -55,8 +55,12 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 # Step 3 - Name the site
 
-* The first step is to give a name to your site. So, click on the **Name your site tab**
+* To begin with, click on the **Name your site** tab
 
+![](https://github.com/harish0986/markdown0071/blob/main/NameYourSite.png)
+
+* Enter a title of your choice
+* Click on **Save settings** tab
 
 
 
