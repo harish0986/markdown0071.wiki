@@ -118,6 +118,14 @@ WordPress is the easiest and the most popular software to build a website or cre
 * Click on the **plus sign** to get more options.
 * Once the editing is done, click on the **Update** tab to save changes.
 
+![](https://github.com/harish0986/markdown0071/blob/main/EditBlock.png)
+
+# Step 7 - Upload a post
+
+* Go back to the dashboard.
+* Click on **Posts** > **Add New**
+
+
 
 
 
