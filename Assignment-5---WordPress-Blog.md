@@ -72,6 +72,10 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 * On the sidebar of the dashboard, click on **Pages** > Add New
 
+![](https://github.com/harish0986/markdown0071/blob/main/NewPage1.png)
+
+* Choose a layout of your choice or else, begin with a blank page.
+
 
 
 
