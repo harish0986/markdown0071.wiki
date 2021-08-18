@@ -49,9 +49,15 @@ WordPress is the easiest and the most popular software to build a website or cre
 ![](https://github.com/harish0986/markdown0071/blob/main/ChooseFreePlan1.png)
 
 * A new site's dashboard will appear on your computer or laptop screen.
-* Now, complete the checklist listed under **Site setup**
+* Now, complete the checklist given under **Site setup** category.
 
-![](https://github.com/harish0986/markdown0071/blob/main/SiteSetup.png)
+![](https://github.com/harish0986/markdown0071/blob/main/SiteSetup1.png)
+
+# Step 3 - Name the site
+
+* The first step is to give a name to your site. So, click on the **Name your site tab**
+
+
 
 
 
