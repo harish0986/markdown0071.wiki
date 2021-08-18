@@ -52,6 +52,7 @@ WordPress is the easiest and the most popular software to build a website or cre
 * A new site's dashboard will appear on your computer or laptop screen.
 * Now, complete the checklist listed under **Site setup**
 
+![](https://github.com/harish0986/markdown0071/blob/main/SiteSetup.png)
 
 
 
