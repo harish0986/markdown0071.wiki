@@ -125,6 +125,10 @@ WordPress is the easiest and the most popular software to build a website or cre
 * Go back to the dashboard.
 * Click on **Posts** > **Add New**
 
+![](https://github.com/harish0986/markdown0071/blob/main/Posts.png)
+
+* Enter a title and start typing to get more options.
+* By clicking on the plus sign, you will get more options on the sidebar.
 
 
 
