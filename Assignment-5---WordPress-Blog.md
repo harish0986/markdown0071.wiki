@@ -31,16 +31,16 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 ![](https://github.com/harish0986/markdown0071/blob/main/Wordpress%20first%20page.jpg)
 
-* Type in your email address
-* Select a user name
-* Create a password
+* Type in your **email address**
+* Select a **user name**
+* Create a **password**
 * Click on the **Create Your Account** tab
 
 ![](https://github.com/harish0986/markdown0071/blob/main/new-wordpress-account.png)
 
 # Step 2 - Get a domain
 
-* This screen allows you to enter the site's name of your choice or some descriptive keywords to proceed further.
+* This screen allows you to enter the **site's name** of your choice or some descriptive keywords to proceed further.
 * Choose the free domain name from the suggested ones.
 
 ![](https://github.com/harish0986/markdown0071/blob/main/DomainName1.png)
@@ -59,7 +59,7 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 ![](https://github.com/harish0986/markdown0071/blob/main/NameYourSite.png)
 
-* Enter a title of your choice
+* Enter a **title** of your choice
 * Click on **Save settings** tab
 
 ![](https://github.com/harish0986/markdown0071/blob/main/SiteName.png)
@@ -70,11 +70,11 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 # Step 4 - Create a page
 
-* On the sidebar of the dashboard, click **Pages** > Add New
+* On the sidebar of the dashboard, click **Pages** > **Add New**
 
 ![](https://github.com/harish0986/markdown0071/blob/main/NewPage1.png)
 
-* Choose a layout of your choice or else, begin with a blank page.
+* Choose a **layout** of your choice or else, begin with a **blank page**
 
 ![](https://github.com/harish0986/markdown0071/blob/main/Layout.png)
 
@@ -84,18 +84,21 @@ WordPress is the easiest and the most popular software to build a website or cre
 
 # Step 5 - Create a menu
 
-* On the sidebar of the dashboard, click Appearance > Menus   
+* On the sidebar of the dashboard, click **Appearance** > **Menus**   
 
 ![](https://github.com/harish0986/markdown0071/blob/main/Appearance%20Menu1.png)
 
-* On the next screen, click the**Create New Menu** tab
+* On the next screen, click the **Create New Menu** tab
 
 ![](https://github.com/harish0986/markdown0071/blob/main/NewMenu.png)
 
-* Name your menu
-* Select the menu location
+* **Name** your menu
+* Select the menu **location**
 * Click on the **Next** tab
 
+![](https://github.com/harish0986/markdown0071/blob/main/MenuNameLocation.png)
+
+* Click on the **Add Items** tab, include all the pages that have been created.
 
 
 
